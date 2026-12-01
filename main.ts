@@ -1,3 +1,20 @@
+// Kebun Senja — a cosy dusk-garden game built for the make.fun gardening bounty.
+// The player tends a small plot as evening falls: sowing seeds, watering beds,
+// harvesting ripe crops before night settles, and spending the harvest on new
+// plantings while fireflies drift across the garden and the light turns gold.
+// This file is the submission entrypoint. When the grader runs it, it gathers
+// the finished game and its screenshots and assembles the submission package:
+//   - the playable game under game/ is copied wholesale into the output folder
+//   - the screenshots under screenshots/ travel with it, first by name as cover
+//   - a dossier.json summary is written into the same output folder using the
+//     vendored make.fun library, which also enforces the dossier caps
+// Those caps bound the submission: a ceiling on dossier bytes, a ceiling on
+// the number of images it may carry, and ceilings on the game payload and the
+// entry HTML, so an oversized entry is refused instead of silently truncated.
+// The playable game ships as ordinary static files that need no network once
+// loaded; this entrypoint holds no gameplay logic, only the packaging step.
+// Run it locally with MAKEFUN_OUTPUT_DIR set to a scratch folder to preview
+// exactly what the grader receives, then inspect dossier.json in that folder.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
